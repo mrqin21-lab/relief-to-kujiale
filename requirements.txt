@@ -1,0 +1,6 @@
+numpy>=1.26
+opencv-python>=4.9
+Pillow>=10.0
+fast-simplification>=0.1.7
+trimesh>=4.0
+PySide6-Essentials>=6.7
